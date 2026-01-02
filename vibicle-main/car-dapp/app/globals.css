@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+/* 🟢 這裡是 v4 的新設定方式，直接宣告變數 */
+@theme {
+  --color-neon-cyan: #00E5FF;
+  --color-retro-blue: #29B6F6;
+  --color-background-dark: #050b14;
+  
+  --font-display: "Press Start 2P", cursive;
+  --font-body: "Space Grotesk", sans-serif;
+  
+  --shadow-neon: 0 0 10px rgba(0, 229, 255, 0.5), 0 0 20px rgba(0, 229, 255, 0.3);
+  --shadow-retro: 6px 6px 0px 0px rgba(0,0,0,1);
+  
+  --image-retro-gradient: linear-gradient(135deg, #E3F2FD 0%, #90CAF9 50%, #42A5F5 100%);
+}
+
+/* 確保全域樣式 */
+body {
+  background-color: var(--color-background-dark);
+  color: #ffffff;
+  font-family: var(--font-body);
+}
+
+/* 復古背景特效 */
+.circuit-bg {
+  background-color: var(--color-background-dark);
+  background-image: 
+      linear-gradient(rgba(0, 229, 255, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 229, 255, 0.05) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+/* 復古捲軸 */
+::-webkit-scrollbar {
+  width: 12px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-background-dark); 
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-retro-blue); 
+  border: 3px solid var(--color-background-dark);
+  border-radius: 6px;
+}
